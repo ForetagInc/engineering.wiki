@@ -2,7 +2,7 @@
 
 At Foretag we only support NextJS apps that are CSR and SSG.
 
-**To disable CSR and ISR**
+**To disable SSR and ISR**
 ```tsx
 // App.tsx
 import dynamic from 'next/dynamic';
